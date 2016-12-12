@@ -1,3 +1,6 @@
+# Schema formats:
+All schemas are in descriptive directory with format *_model.js
+ex: `app/users/user_model.js`
 # Backend Endpoints:
 
 ## User calls:
