@@ -7,12 +7,12 @@ ex: `app/users/user_model.js`
 
 
 `/api/user/check/hi`
-* `GET`
+* Request type: `GET`
 * `auth: admin`
 * Returns JSON object saying hi
 
 `/api/user/login`
-* `GET`
+* Request type: `GET`
 * `auth: none`
 * Params:
 `{
@@ -22,19 +22,19 @@ email: String
 * Updates jwt on backend if user exists, creates new user if user does not exist
 
 `/api/user/:username`
-* `GET`
+* Request type: `GET`
 * `auth: standard`
 * Returns: `user` object
 * Grabs user information from database
 
 `/api/user/multi`
-* `GET`
+* Request type: `GET`
 * `auth: standard`
 * Returns: array of `user` objects
 * Grabs all users from a teammate array passed to the endpoint
 
 `/api/user/:id`
-* `POST`
+* Request type: `POST`
 * `auth: standard`
 * params:
 `{
@@ -48,14 +48,14 @@ resume: String
 * Updates a user entry in the database
 
 `/api/user/:id`
-* `DELETE`
+* Request type: `DELETE`
 * `auth: standard`
 *Returns none, deletes user on backend
 
 ## Administrator calls
 
 `/api/admin/:id`
-* `POST`
+* Request type: `POST`
 * `auth: admin`
 * params:
 `{
@@ -64,13 +64,13 @@ role: String,
 * Updates user permission to admin or user
 
 `/api/admin/sponsor/new`
-* `POST`
+* Request type: `POST`
 * `auth: admin`
 * Returns new `sponsor` object
 * Create a new Sponsor
 
 `/api/admin/sponsor/:id`
-* `POST`
+* Request type: `POST`
 * `auth: admin`
 * params:
 `{
@@ -81,18 +81,18 @@ sponsor_desc: String
 * Edit a sponsor
 
 `/api/admin/sponsor/:id`
-* `DELETE`
+* Request type: `DELETE`
 * `auth: admin`
 * Removes sponsor from backend
 
 `/api/admin/prize/new`
-* `POST`
+* Request type: `POST`
 * `auth: admin`
 * Returns new `prize` object
 * Create a prize
 
 `api/admin/prize/:id`
-* `POST`
+* Request type: `POST`
 * `auth: admin`
 * params:
 `{
@@ -103,12 +103,12 @@ prize_desc: String
 * Edit a prize
 
 `/api/admin/prize/:id`
-* `DELETE`
+* Request type: `DELETE`
 * `auth: admin`
 * Removes prize from backend
 
 `/api/alert/new`
-* `POST`
+* Request type: `POST`
 * `auth: admin`
 * params:
 `{
@@ -119,11 +119,11 @@ text: String
 ##Teams calls:
 
 `/api/teams/`
-* `GET`
+* Request type: `GET`
 * Returns array with all teams in backend
 
 `/api/teams/teammates`
-* `GET`
+* Request type: `GET`
 * `auth: standard`
 * params:
 `{
@@ -132,13 +132,13 @@ teammates: Array of Strings
 * Returns array of teammates
 
 `/api/teams/:name`
-* `POST`
+* Request type: `POST`
 * `auth: standard`
 * Returns a new team
 * Create a team
 
 `/api/teams/:id/modify`
-* `POST`
+* Request type: `POST`
 * `auth: standard`
 * params:
 `{
@@ -150,12 +150,12 @@ location: String
 * Returns updated `team` object
 
 `/api/teams/:id`
-* `DELETE`
+* Request type: `DELETE`
 * `auth: standard`
 * Deletes team on backend
 
 `/api/teams/:id/modify/:username`
-* `POST`
+* Request type: `POST`
 * `auth: standard`
 * params:
 `{
@@ -164,7 +164,7 @@ username: String
 * Adds username to teammate array in specified team
 
 `/api/teams/:id/modify/:username`
-* `DELETE`
+* Request type: `DELETE`
 * `auth: standard`
 * params:
 `{
@@ -173,7 +173,7 @@ username: String
 * Removes username from teammate array in specified team
 
 `/api/teams/:id/help`
-* `POST`
+* Request type: `POST`
 * `auth: standard`
 * params:
 `{
@@ -185,17 +185,17 @@ help: String
 ## Sponsor's calls
 
 `/api/sponsors/`
-* `GET`
+* Request type: `GET`
 * Returns all sponsors in the database
 
 ## Prizes calls
 
 `/api/prizes`
-* `GET`
+* Request type: `GET`
 * Returns all prizes in the database
 
 ## Alerts calls
 
 `/api/alerts/`
-* `GET`
+* Request type: `GET`
 * Returns all prizes in the database
